@@ -108,7 +108,7 @@ export default function Signup() {
           ) : (
             <div style={{ textAlign: "center", padding: "44px 20px" }}>
               <div className="form-success-icon">🎉</div>
-              <div className="form-success-title syne">You&apos;re on the list.</div>
+              <div className="form-success-title syne">You&apos;re on the priority list.</div>
               <p className="form-success-sub" style={{ color: "rgba(255,255,255,0.45)" }}>We&apos;ll be in touch within one business day. In the meantime, that pile of CVs isn&apos;t getting any smaller — but it&apos;s about to.</p>
             </div>
           )}

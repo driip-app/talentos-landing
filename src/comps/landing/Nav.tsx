@@ -1,18 +1,17 @@
 import { useState, useEffect } from "react";
 import StaggeredMenu from "./StaggeredMenu";
 
-interface NavProps {
-  onOpenEarlyAccess: () => void;
-}
+const LOGIN_URL = "https://app.driip.ai/login";
 
 const mobileMenuItems = [
   { label: "Meet the Agents", ariaLabel: "See the agent lineup", link: "#platform" },
   { label: "Agent Superpowers", ariaLabel: "See what the agents can do", link: "#features" },
   { label: "Find Your Agent", ariaLabel: "Find the right agent for you", link: "#personas" },
   { label: "Early Access Pass", ariaLabel: "Request an early access pass", link: "#demo" },
+  { label: "Register / Login", ariaLabel: "Register or log in to Driip", link: LOGIN_URL },
 ];
 
-export default function Nav({ onOpenEarlyAccess }: NavProps) {
+export default function Nav() {
   const [isMobile, setIsMobile] = useState(false);
   const [menuOpenColor, setMenuOpenColor] = useState("");
 
@@ -38,8 +37,6 @@ export default function Nav({ onOpenEarlyAccess }: NavProps) {
         colors={["#9F73E6", "#6342AC"]}
         accentColor="#9F73E6"
         logoUrl="/images/driip-logo.png"
-        ctaLabel="Register / Login"
-        onCtaClick={onOpenEarlyAccess}
       />
     );
   }
@@ -56,7 +53,7 @@ export default function Nav({ onOpenEarlyAccess }: NavProps) {
         <a href="#personas">Find Your Agent</a>
         <a href="#demo">Early Access Pass</a>
       </div>
-      <button type="button" onClick={onOpenEarlyAccess} className="nav-cta" style={{ fontFamily: "'Inter', sans-serif", textTransform: "none", border: "none", cursor: "pointer" }}>Register / Login</button>
+      <a href={LOGIN_URL} className="nav-cta" style={{ fontFamily: "'Inter', sans-serif", textTransform: "none" }}>Register / Login</a>
     </nav>
   );
 }
