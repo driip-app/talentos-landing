@@ -63,7 +63,7 @@ export default function EarlyAccessCard({ open, onClose }: EarlyAccessCardProps)
           <p>Login is currently available to a limited number of Driip partners.</p>
           <p>Request an early access pass and get your hands on exciting AI agents we&apos;re experimenting with before they are made public.</p>
         </div>
-        <button type="button" className="ea-cta" onClick={requestAccess}>Request Early Access</button>
+        <button type="button" className="ea-cta" onClick={requestAccess}>Request Full Access</button>
       </div>
     </div>
   );

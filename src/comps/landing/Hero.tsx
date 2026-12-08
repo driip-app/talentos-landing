@@ -24,10 +24,9 @@ export default function Hero({ onOpenWaitlist }: HeroProps) {
       </div>
       <div className="hero-inner">
         <h1 className="syne">
-          <span className="hero-title-word">Deploy agents and</span>{" "}
-          <span className="hero-title-word">hire the team</span>
+          <span className="hero-title-word">Hiring agents for Canadian businesses</span>{" "}
           <br />
-          <em>that shapes your<br className="mobile-br" /> company&apos;s future</em>
+          <em className="hero-title-word">Your first role is always on us</em>
         </h1>
         <p className="hero-sub" style={{ fontFamily: "'Inter', sans-serif" }}>
           Agents designed to complement, not replace, human decision-making

@@ -21,7 +21,7 @@ const PERSONAS = [
     transformOrigin: "center 50%",
     scale: 1.7,
     title: "Focus on building, fundraising and keeping the lights on.",
-    desc: "You posted a role. You have 180 applications, 3 investor meetings, a product sprint, and a board update. The good news: Driip has already read all 180, scheduled interviews for the top 4, and sent rejections to the rest. The bad news: there isn't any.",
+    desc: "You posted a role. You have 180 applications, 3 investor meetings, a product sprint, and a board update. The good news: Driip has already read all 180, checked the panel calendar, and scheduled interviews for the top 3 and with a waitlist to review.",
   },
   {
     label: "HIRING MANAGERS",
@@ -66,13 +66,13 @@ export default function AgentFinderSection() {
         </motion.h2>
         <motion.p
           className="section-sub"
-          style={{ marginBottom: 48 }}
+          style={{ marginBottom: 48, maxWidth: "none", whiteSpace: "nowrap" }}
           initial={{ opacity: 0, y: 14 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.8, delay: 0.28, ease: EASE }}
         >
-          That means everyone stops doing the part they hate. The whole hiring cycle moves faster. And nobody goes home at 7 pm with 258 unread CVs.
+          That means everyone stops doing the part they hate. The whole hiring cycle moves faster.
         </motion.p>
 
         <div
