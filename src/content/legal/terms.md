@@ -150,18 +150,59 @@ Driip does not claim to be free of bias.
 
 ## 11. Liability
 
-[TBD with counsel: liability cap (commonly the fees paid in the 12 months before the claim), exclusion of indirect and consequential loss, and carve-outs (for example breach of confidentiality, your payment obligations, and each party's indemnities).]
+**No indirect losses.** To the extent the law allows, neither party is liable for any of the following, even if it was told they were possible:
+
+- indirect, incidental, special, consequential or punitive damages;
+- lost profits, revenue or goodwill;
+- the cost of replacement services.
+
+**Cap.** To the extent the law allows, each party's total liability arising out of or relating to this agreement is limited to the greater of:
+
+- the fees you paid Driip in the 12 months before the event that gave rise to the claim; and
+- CAD $100.
+
+**Exceptions.** These limits do not apply to:
+
+- a party's breach of its confidentiality obligations;
+- your obligation to pay fees;
+- a party's obligations under section 12 (Indemnities);
+- a party's fraud, gross negligence or wilful misconduct.
 
 Nothing in these terms limits liability that cannot be limited by law.
 
 ## 12. Indemnities
 
-[TBD with counsel: indemnities. A typical structure is that the Customer covers claims arising from its job content, criteria and hiring decisions, and Driip covers claims that the service infringes a third party's intellectual property.]
+**By Driip.** Driip will defend you against any third-party claim that the service, used as these terms allow, infringes that party's intellectual property rights. Driip will pay the damages and costs finally awarded against you, or agreed in a settlement Driip approves.
+
+If such a claim is made or seems likely, Driip may do any of the following:
+
+- get you the right to keep using the service;
+- change the service so it no longer infringes;
+- end the affected part of the service and refund any prepaid fees you have not used.
+
+This does not cover claims caused by your content, by your combining the service with things Driip did not provide, or by use that breaks these terms.
+
+**By you.** You will defend Driip against any third-party claim arising from:
+
+- the content and candidate information you submit;
+- your job postings and screening criteria;
+- your hiring decisions;
+- your use of the service in breach of these terms or the law.
+
+You will pay the damages and costs finally awarded against Driip, or agreed in a settlement you approve.
+
+**Process.** The party asking for protection must:
+
+- tell the other party promptly about the claim;
+- let it control the defence and settlement;
+- give reasonable help, at the other party's expense.
+
+A settlement may not admit fault on behalf of the protected party, or require it to pay anything, without its consent.
 
 ## 13. General
 
-- **Governing law:** these terms are governed by the laws of [TBD: province, e.g. Ontario] and the federal laws of Canada that apply there. Disputes go to the courts of [TBD: city].
-- **Changes:** we will give you at least [TBD: e.g. 30] days' notice of material changes to these terms. Where the law requires, we will ask you to accept the new version. Your continued use after the effective date means you accept the change.
+- **Governing law:** these terms are governed by the laws of Ontario and the federal laws of Canada that apply there. Each party agrees that disputes will be heard only by the courts of Toronto, Ontario.
+- **Changes:** we will give you at least 30 days' notice of material changes to these terms. Where the law requires, we will ask you to accept the new version. Your continued use after the effective date means you accept the change.
 - **Assignment:** neither party may assign the agreement without consent, except to a successor in a merger or sale of the business.
 - **Entire agreement:** these terms, the Order and the DPA are the whole agreement between the parties on this subject.
 - **No waiver:** if either party does not enforce a right, it has not given that right up.
