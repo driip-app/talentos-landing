@@ -24,7 +24,7 @@ export default function TalentOSPage() {
           rel="stylesheet"
         />
       </Head>
-      <Nav onOpenWaitlist={() => setShowWaitlist(true)} />
+      <Nav />
       <Hero onOpenWaitlist={() => setShowWaitlist(true)} />
       <Platform />
       <Features />

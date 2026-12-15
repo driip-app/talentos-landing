@@ -19,12 +19,12 @@ type Agent = {
 };
 
 const AGENTS: Agent[] = [
-  { name: "Scribe", tasks: ["Define Your Hire", "Craft Magnetic Listings", "Get Roles Seen"], saving: "2–3 hrs", fan: { x: "158%", y: 64, rotate: -11, z: 1 } },
-  { name: "Scout", tasks: ["Spot Strong Matches", "Score Every Applicant", "Surface Your Shortlist"], saving: "38–40 hrs", fan: { x: "95%", y: 24, rotate: -7, z: 2 } },
+  { name: "Scribe", tasks: ["Create Customizable Jobs", "Create Scoring Rubric", "Post on Socials"], saving: "2–3 hrs", fan: { x: "158%", y: 64, rotate: -11, z: 1 } },
+  { name: "Scout", tasks: ["Spot Strong Matches", "Score Every Talent", "Rank your Shortlist"], saving: "38–40 hrs", fan: { x: "95%", y: 24, rotate: -7, z: 2 } },
   { name: "Hunt", tasks: ["Discover Untapped Talent", "Build Talent Pipelines", "Spark Candidate Conversations"], saving: "15–25 hrs", fan: { x: "32%", y: 4, rotate: -2, z: 3 } },
-  { name: "Sync", tasks: ["Find Shared Availability", "Book Interviews Faster", "Send Calendar Invites"], saving: "5–10 hrs", fan: { x: "-32%", y: 4, rotate: 2, z: 3 } },
+  { name: "Sync", tasks: ["Check Panel Calendar", "Find Panel Availability", "Send Interview Invites"], saving: "5–10 hrs", fan: { x: "-32%", y: 4, rotate: 2, z: 3 } },
   { name: "Probe", tasks: ["Uncover Candidate Potential", "Capture Every Answer", "Identify Standout Talent"], saving: "10–15 hrs", fan: { x: "-95%", y: 24, rotate: 7, z: 2 } },
-  { name: "Pulse", tasks: ["Keep Candidates Informed", "Keep Conversations Moving", "Deliver Hiring Decisions"], saving: "8–12 hrs", fan: { x: "-158%", y: 64, rotate: 11, z: 1 } },
+  { name: "Pulse", tasks: ["Send Follow-up Emails", "Send Application Updates", "Deliver Hiring Decisions"], saving: "8–12 hrs", fan: { x: "-158%", y: 64, rotate: 11, z: 1 } },
 ];
 
 function useIsMobile() {
@@ -125,7 +125,7 @@ export default function Platform() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.8, delay: 0.28, ease: EASE }}
         >
-          Pick your agents and save up to 105 hours per hire.
+          Pick your agent and hire your team. No monthly commitment.
         </motion.p>
         <div ref={rowRef} className="platform-grid">
           {AGENTS.map((agent, i) => (

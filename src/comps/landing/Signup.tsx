@@ -62,7 +62,7 @@ export default function Signup() {
       </div>
       <div className="signup-inner">
         <h2 className="signup-title syne">Your next great hire is<br className="mobile-br" /> in<br />{" "}that pile <em>right now.</em></h2>
-        <p className="signup-sub">Join our waitlist. No enterprise pricing drama.</p>
+        <p className="signup-sub">Request an early access pass. No enterprise pricing drama.</p>
         <div className="signup-form">
           {!submitted ? (
             <form onSubmit={handleSubmit}>
@@ -102,13 +102,13 @@ export default function Signup() {
                 </div>
               </div>
               <button type="submit" className="form-submit" style={{ width: "100%", marginTop: 20, padding: 12, borderRadius: 6, background: "var(--driip-orange)", border: "none", color: "var(--dark)", fontSize: 13, fontFamily: "'Inter', sans-serif", fontWeight: 600, letterSpacing: ".04em", textTransform: "none", cursor: "pointer", transition: "all 0.18s" }} onMouseEnter={e => { e.currentTarget.style.filter = "brightness(.92)"; }} onMouseLeave={e => { e.currentTarget.style.filter = ""; }}>
-                Get Early Access
+                Request Early Access Pass
               </button>
             </form>
           ) : (
             <div style={{ textAlign: "center", padding: "44px 20px" }}>
               <div className="form-success-icon">🎉</div>
-              <div className="form-success-title syne">You&apos;re on the list.</div>
+              <div className="form-success-title syne">You&apos;re on the priority list.</div>
               <p className="form-success-sub" style={{ color: "rgba(255,255,255,0.45)" }}>We&apos;ll be in touch within one business day. In the meantime, that pile of CVs isn&apos;t getting any smaller — but it&apos;s about to.</p>
             </div>
           )}

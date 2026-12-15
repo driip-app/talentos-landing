@@ -86,13 +86,13 @@ export default function Features() {
 
               <div className="feature-panel" id="p-bias">
                 <div>
-                  <div className="fp-agent-tag a1 mono">BIAS-FREE</div>
+                  <div className="fp-agent-tag a1 mono">Evidence Based Scoring</div>
                   <h3 className="fp-title syne">We strip the bias fields<br />{" "}before scoring runs.</h3>
                   <div className="fp-bullets">
                     <div className="fp-bullet"><div className="fp-check t">✓</div><span>Name, address, institution stripped at ingestion — not as an afterthought, but as architecture</span></div>
                     <div className="fp-bullet"><div className="fp-check t">✓</div><span>Candidates scored against your rubric independently, with no anchoring from other CVs</span></div>
                     <div className="fp-bullet"><div className="fp-check t">✓</div><span>Grounded in validity research and bias-interruption frameworks</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Your shortlist is legally defensible because every score is backed by criterion-level evidence</span></div>
+                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Your shortlist is backed by criterion-level evidence</span></div>
                   </div>
                 </div>
                 <div>
@@ -185,7 +185,7 @@ export default function Features() {
                     <div className="fp-bullet"><div className="fp-check t">✓</div><span>Criterion-level evidence breakdown on every candidate card with a full evidence log</span></div>
                     <div className="fp-bullet"><div className="fp-check t">✓</div><span>Override any criterion in one click, add a reason, and the score recalculates</span></div>
                     <div className="fp-bullet"><div className="fp-check t">✓</div><span>Every override is logged with a timestamp, operator, and reason — full audit trail included</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Your shortlist is legally defensible — every decision is documented</span></div>
+                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Review the evidence behind each score — every decision is documented</span></div>
                   </div>
                 </div>
                 <div>
