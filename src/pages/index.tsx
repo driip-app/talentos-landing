@@ -7,6 +7,7 @@ import Features from "@/comps/landing/Features";
 import Signup from "@/comps/landing/Signup";
 import AgentFinderSection from "@/comps/AgentFinderSection";
 import TalentOSWaitlist from "@/comps/TalentOSWaitlist";
+import SiteFooter from "@/comps/landing/SiteFooter";
 
 export default function TalentOSPage() {
   const [showWaitlist, setShowWaitlist] = useState(false);
@@ -29,6 +30,7 @@ export default function TalentOSPage() {
       <Features />
       <AgentFinderSection />
       <Signup />
+      <SiteFooter />
       {showWaitlist && (
         <div style={{ position: "fixed", inset: 0, zIndex: 1000, overflowY: "auto" }}>
           <button

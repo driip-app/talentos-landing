@@ -406,3 +406,24 @@ nav{position:sticky;top:0;z-index:100;background:rgba(8,8,11,0.96);backdrop-filt
 .headache-menu{list-style:none;margin:0;padding:0;position:absolute;top:calc(100% + 4px);left:0;right:0;background:#0D0D0E;border:1px solid rgba(159,115,230,0.3);border-radius:7px;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,0.5);}
 .headache-menu li{padding:10px 14px;font-size:13px;color:#fff;cursor:pointer;}
 .headache-menu li:hover{background:#9F73E6;color:#0D0D0E;}
+
+/* Legal pages (/privacy, /terms) and the site footer */
+.legal{background:var(--dark);color:rgba(255,255,255,0.78);padding:64px 24px 96px;min-height:100vh;}
+.legal-doc{max-width:760px;margin:0 auto;font-size:15px;line-height:1.75;}
+.legal-doc h1{font-family:'Geom',sans-serif;font-size:40px;font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.1;margin-bottom:20px;}
+.legal-doc h2{font-family:'Geom',sans-serif;font-size:22px;font-weight:700;color:#fff;margin:48px 0 14px;}
+.legal-doc h3{font-size:16px;font-weight:600;color:#fff;margin:28px 0 10px;}
+.legal-doc p,.legal-doc ul,.legal-doc table{margin-bottom:16px;}
+.legal-doc ul{padding-left:22px;}
+.legal-doc li{margin-bottom:6px;}
+.legal-doc strong{color:#fff;font-weight:600;}
+.legal-doc a{color:var(--driip-light);text-decoration:underline;text-underline-offset:3px;}
+.legal-doc hr{border:none;border-top:1px solid rgba(255,255,255,0.1);margin:36px 0;}
+.legal-doc table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow-x:auto;}
+.legal-doc th,.legal-doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);}
+.legal-doc th{color:#fff;font-weight:600;}
+.legal-tbd{background:rgba(255,132,75,0.18);color:var(--driip-orange);border-radius:4px;padding:1px 4px;}
+.site-footer{background:var(--dark);border-top:1px solid rgba(255,255,255,0.06);padding:24px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;color:rgba(255,255,255,0.45);}
+.site-footer-links{display:flex;gap:24px;}
+.site-footer-links a:hover{color:var(--driip);}
+@media (max-width:640px){.legal{padding:40px 20px 72px;}.legal-doc h1{font-size:30px;}.site-footer{padding:20px;justify-content:center;}}
