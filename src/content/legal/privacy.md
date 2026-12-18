@@ -101,7 +101,9 @@ This section covers information we receive from Google APIs when you sign in wit
 
 **Storage and deletion:** we store your Google access tokens encrypted. You can disconnect your Google account in Driip, or remove Driip's access at any time at https://myaccount.google.com/permissions. When you disconnect, we delete your stored tokens. To ask us to delete any other Google user data we hold, email privacy@driip.ai.
 
-**Limited Use:** Driip's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+**Limited Use:** Driip's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. The use of raw or derived user data received from Google Workspace APIs will adhere to the [Google User Data Policy](https://developers.google.com/workspace/workspace-api-user-data-developer-policy), including the Limited Use requirements.
+
+**AI and Google user data:** we do not use, transfer or sell Google user data, whether raw, aggregated or derived, to create, train or improve foundational or generalised AI or machine-learning models. When Google user data is processed by an AI model to answer you, we send it through OpenRouter with a setting that allows only providers that do not store or train on it.
 
 ## 4. How AI is used
 
