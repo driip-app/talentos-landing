@@ -1,7 +1,7 @@
 # Driip Privacy Policy
 
 **Effective:** December 16, 2026
-**Last updated:** December 16, 2026
+**Last updated:** December 19, 2026
 
 Driip Inc. ("**Driip**", "**we**", "**us**") provides an AI-assisted hiring platform used by employers. This policy explains how we handle personal information on driip.ai, app.driip.ai, our candidate application pages, our interview-scheduling pages, and the emails we send. It covers three groups of people: **job applicants**, **employer users** (recruiters, hiring managers and interviewers), and **visitors** to our websites.
 
@@ -46,13 +46,13 @@ If you are not sure who to contact, write to us. Include the employer's name and
 - Support correspondence.
 - Billing details. Card payments are handled by Stripe, and your card number goes directly to Stripe. Driip does not receive or store your full card number. We receive limited details from Stripe, such as your billing name, email and address, the card type, the last four digits and the expiry date.
 
-**Calendar access:** if you connect a Google account, we access your calendar's free/busy information to find interview times, and we create, update and cancel interview events and video-meeting links. We do not read the contents of your other calendar events. We store your Google access tokens encrypted.
+**Calendar access:** if you connect a Google account, we use it only to schedule interviews, as described in section 3 ("Google user data").
 
 **Why:** to provide the workspace, schedule interviews, administer accounts and purchases, and respond to support requests.
 
 ### Interviewers invited by an employer
 
-If an employer adds you to an interview panel, we receive your name and email address. We send you an invitation to connect your calendar. If you connect it, we use your free/busy information and create interview events as described above.
+If an employer adds you to an interview panel, we receive your name and email address. We send you an invitation to connect your calendar. If you connect it, we use your free/busy information only to find interview times, as described in section 3 ("Google user data").
 
 ### Visitors and all users
 
@@ -75,7 +75,35 @@ We do not collect applicant information from job boards or public social-media p
 
 Please do not include social insurance numbers, banking information, health information or other sensitive details in an application unless the employer has asked for them and explained why. To ask for an accommodation in the hiring process, use the contact in the job posting or the employer's notice.
 
-## 3. How AI is used
+## 3. Google user data
+
+This section covers information we receive from Google APIs when you sign in with Google or connect your Google Calendar. Where it differs from any other part of this policy, this section applies to that data.
+
+**What we access and why:**
+
+- **Your email address and basic profile** (sign-in and calendar connection): to identify your account and to show which Google account is connected.
+- **Your calendar's free/busy information:** to find times when you and the other interviewers are available. We see only whether a time is busy or free. We do not read the titles, descriptions, attendees or other contents of your calendar events.
+- **Your calendar time-zone setting:** to show and schedule interview times in your time zone.
+- **Interview events that Driip creates:** to create, update and cancel interview events and their Google Meet links on your calendar. We change only the events Driip created.
+
+**How we use it:** we use Google user data only to provide and improve the interview-scheduling features you can see in Driip. We do not use it for any other purpose.
+
+**What we do not do with Google user data:**
+
+- We do not use it for advertising, including personalised, retargeted or interest-based advertising.
+- We do not sell it.
+- We do not use it to train, develop or improve AI or machine-learning models, ours or anyone else's.
+- We do not use it to decide whether anyone is creditworthy or for lending.
+- We do not give it to analytics tools such as PostHog or Google Analytics.
+- Our staff do not read it unless you ask us to (for example in a support request), it is needed for security or to investigate abuse, or the law requires it.
+
+**Sharing:** we transfer Google user data only when it is needed to provide the scheduling features above. For example, the interview time and Meet link go to the candidate and the other interviewers in the invitation. Your free/busy information is never sent to our AI providers. If you ask Driip's assistant about an interview, it can see the confirmed time and meeting link so it can answer you. Our AI providers may not use that information to train models. We may also transfer Google user data when the law requires it or as part of a merger, acquisition or sale of our business.
+
+**Storage and deletion:** we store your Google access tokens encrypted. You can disconnect your Google account in Driip, or remove Driip's access at any time at https://myaccount.google.com/permissions. When you disconnect, we delete your stored tokens. To ask us to delete any other Google user data we hold, email privacy@driip.ai.
+
+**Limited Use:** Driip's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## 4. How AI is used
 
 Depending on the features an employer turns on, Driip's AI tools can:
 
@@ -102,7 +130,7 @@ AI outputs can be incomplete or wrong. A low score does not mean you are unquali
 
 **AI providers and model training.** We send application materials and employer content to third-party AI model providers through OpenRouter, only to produce the outputs described above. Driip does not use applicant information or employer hiring data to train AI models. We do not allow our AI providers to use it for training either.
 
-## 4. Who receives information
+## 5. Who receives information
 
 **The employer.** We share applicant information and screening outputs with the employer and the members of its hiring team that it authorises.
 
@@ -124,11 +152,11 @@ Integrations an employer turns on, such as Lever or Rippling, exchange informati
 
 We do not sell personal information.
 
-## 5. Where information is processed
+## 6. Where information is processed
 
 Our main servers are located in Nuremberg, Germany. Several of our service providers, including our AI, email and analytics providers, process information in the United States and possibly other countries. Information processed outside your province or country is subject to the laws there and may be accessible to courts, law enforcement and national security authorities in those places. To learn more about how our service providers outside Canada handle personal information, contact our privacy contact.
 
-## 6. How long we keep information
+## 7. How long we keep information
 
 - **Applicant information and screening outputs:** kept until the employer asks us to delete them or closes its account. Employers may need to keep some records for a set time by law. For example, Ontario employers must keep job postings and some decision notices for three years.
 - **Employer accounts:** kept while the account is active and for 30 days after it closes, so the customer can export its data. After that, the account and the applicant information in it are deleted. Billing records are kept as long as tax law requires.
@@ -137,7 +165,7 @@ Our main servers are located in Nuremberg, Germany. Several of our service provi
 
 When a retention period ends, we delete or anonymise the information.
 
-## 7. Security
+## 8. Security
 
 We protect personal information with safeguards appropriate to its sensitivity, including:
 
@@ -150,7 +178,7 @@ We protect personal information with safeguards appropriate to its sensitivity, 
 
 No system is perfectly secure. If a breach creates a real risk of significant harm, we will notify affected people, the employer and the regulators as the law requires.
 
-## 8. Your choices and rights
+## 9. Your choices and rights
 
 You can contact our privacy contact to:
 
@@ -158,7 +186,7 @@ You can contact our privacy contact to:
 - request a copy of it, including a portable copy where the law gives you that right;
 - correct it;
 - withdraw your consent where we rely on it, subject to legal or contractual limits;
-- ask for an automated decision to be reviewed (see section 3);
+- ask for an automated decision to be reviewed (see section 4);
 - make a complaint.
 
 We may ask you to verify your identity. We respond within the time the law requires, normally 30 days. For application records and hiring decisions that the employer controls, we will help the employer respond or send your request to it.
@@ -167,6 +195,6 @@ We may ask you to verify your identity. We respond within the time the law requi
 
 If you are not satisfied with our response, you can complain to the Office of the Privacy Commissioner of Canada or to the privacy regulator in your province.
 
-## 9. Changes to this policy
+## 10. Changes to this policy
 
 We will post any update here and change the "Last updated" date. If a change is significant, we will give more prominent notice and ask for consent again where the law requires it.
