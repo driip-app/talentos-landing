@@ -45,7 +45,7 @@ export default function Nav() {
     <nav>
       <a href="#top" className="nav-logo">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/driip-logo.png" alt="Driip" style={{ mixBlendMode: "screen" }} />
+        <img src="/images/driip-logo.png" alt="Driip Inc." style={{ mixBlendMode: "screen" }} />
       </a>
       <div className="nav-links">
         <a href="#platform">Meet the Agents</a>

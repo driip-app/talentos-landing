@@ -22,7 +22,7 @@ export default function LegalPage({ title, description, html, hasPlaceholders }:
       <nav>
         <Link href="/" className="nav-logo">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/driip-logo.png" alt="Driip" style={{ mixBlendMode: "screen" }} />
+          <img src="/images/driip-logo.png" alt="Driip Inc." style={{ mixBlendMode: "screen" }} />
         </Link>
       </nav>
       <main className="legal">
