@@ -15,29 +15,26 @@ const cardClassName =
 
 const PERSONAS = [
   {
-    label: "FOUNDERS",
+    label: "Startup founders",
     image: "/images/persona-founders-new.png",
     objectPosition: "center top",
     transformOrigin: "center 50%",
     scale: 1.7,
-    title: "Focus on building, fundraising and keeping the lights on.",
-    desc: "You posted a role. You have 180 applications, 3 investor meetings, a product sprint, and a board update. The good news: Driip has already read all 180, checked the panel calendar, and scheduled interviews for the top 3 and with a waitlist to review.",
+    title: "Spend more time growing your company and less time managing applications.",
   },
   {
-    label: "HIRING MANAGERS",
+    label: "Hiring managers",
     image: "/images/persona-hiring-managers-2.png",
     objectPosition: "center center",
     scale: 1.6,
-    title: "Get a shortlist you can explain, not just defend.",
-    desc: "You're not just reviewing candidates. You're going to have to justify this shortlist to your VP, your founder, and yourself at 11 pm. Every Driip score comes with a criterion-level breakdown, so you're sharing evidence, not hunches.",
+    title: "Review scoring criteria and candidate shortlists supported by clear, role-specific evidence.",
   },
   {
-    label: "TA TEAMS",
+    label: "Recruitment teams",
     image: "/images/persona-ta-teams-3.png",
     objectPosition: "center bottom",
     scale: 1.3,
-    title: "Start spending Mondays recruiting, not screening.",
-    desc: "The best part of your job isn't reading CVs, chasing calendar slots, or writing the same rejection for the fourteenth time this week. Driip eliminates all three, so you can spend your time on the part that actually requires a human.",
+    title: "Manage more roles without adding unnecessary administrative work.",
   },
 ]
 
@@ -62,17 +59,17 @@ export default function AgentFinderSection() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 1.1, delay: 0.1, ease: EASE }}
         >
-          Driip works <em style={{ fontStyle: "normal", color: "#9F73E6" }}>differently</em> for everyone.
+          Built for teams of <em style={{ fontStyle: "normal", color: "#9F73E6" }}>every size</em>.
         </motion.h2>
         <motion.p
           className="section-sub"
-          style={{ marginBottom: 48, maxWidth: "none", whiteSpace: "nowrap" }}
+          style={{ marginBottom: 48 }}
           initial={{ opacity: 0, y: 14 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.8, delay: 0.28, ease: EASE }}
         >
-          That means everyone stops doing the part they hate. The whole hiring cycle moves faster.
+          Whether you&apos;re hiring your first employee or building your next department
         </motion.p>
 
         <div
@@ -120,9 +117,6 @@ export default function AgentFinderSection() {
                   <h3 className="syne" style={{ fontSize: 19, fontWeight: 800, color: "#fff", marginBottom: 18, lineHeight: 1.3 }}>
                     {p.title}
                   </h3>
-                  <p style={{ fontSize: 12.5, color: "rgba(255,255,255,0.48)", lineHeight: 1.65, marginBottom: 16 }}>
-                    {p.desc}
-                  </p>
                 </CutoutCardContent>
               </CutoutCard>
             </motion.div>

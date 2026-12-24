@@ -13,18 +13,19 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 
 type Agent = {
   name: string;
-  tasks: string[];
-  saving?: string;
+  role?: string;
+  about?: string;
+  comingSoon?: boolean;
   fan: { x: string; y: number; rotate: number; z: number };
 };
 
 const AGENTS: Agent[] = [
-  { name: "Scribe", tasks: ["Create Customizable Jobs", "Create Scoring Rubric", "Post on Socials"], saving: "2–3 hrs", fan: { x: "158%", y: 64, rotate: -11, z: 1 } },
-  { name: "Scout", tasks: ["Spot Strong Matches", "Score Every Talent", "Rank your Shortlist"], saving: "38–40 hrs", fan: { x: "95%", y: 24, rotate: -7, z: 2 } },
-  { name: "Hunt", tasks: ["Discover Untapped Talent", "Build Talent Pipelines", "Spark Candidate Conversations"], saving: "15–25 hrs", fan: { x: "32%", y: 4, rotate: -2, z: 3 } },
-  { name: "Sync", tasks: ["Check Panel Calendar", "Find Panel Availability", "Send Interview Invites"], saving: "5–10 hrs", fan: { x: "-32%", y: 4, rotate: 2, z: 3 } },
-  { name: "Probe", tasks: ["Uncover Candidate Potential", "Capture Every Answer", "Identify Standout Talent"], saving: "10–15 hrs", fan: { x: "-95%", y: 24, rotate: 7, z: 2 } },
-  { name: "Pulse", tasks: ["Send Follow-up Emails", "Send Application Updates", "Deliver Hiring Decisions"], saving: "8–12 hrs", fan: { x: "-158%", y: 64, rotate: 11, z: 1 } },
+  { name: "Scribe", role: "Job Architect", about: "Define role requirements, establish screening criteria, share rubric with hiring manager for feedback, and post job on socials.", fan: { x: "158%", y: 64, rotate: -11, z: 1 } },
+  { name: "Scout", role: "Screener", about: "Connect your existing ATS, evaluate applications against the approved criteria, and receive a competitive ranked shortlist.", fan: { x: "95%", y: 24, rotate: -7, z: 2 } },
+  { name: "Sync", role: "Interview Scheduler", about: "Integrate your calendar, coordinate panel availability, find open interview slots, and manage candidate interview invitations.", fan: { x: "32%", y: 4, rotate: -2, z: 3 } },
+  { name: "Pulse", role: "Communicator", about: "Generate candidate email templates, manage candidate updates, automate application follow-ups, and hiring communications.", fan: { x: "-32%", y: 4, rotate: 2, z: 3 } },
+  { name: "Hunt", comingSoon: true, fan: { x: "-95%", y: 24, rotate: 7, z: 2 } },
+  { name: "Probe", comingSoon: true, fan: { x: "-158%", y: 64, rotate: 11, z: 1 } },
 ];
 
 function useIsMobile() {
@@ -65,15 +66,20 @@ function AgentCard({ agent, num, openness, mobile }: { agent: Agent; num: number
             transition={{ duration: 0.7, delay: delay + 0.35, ease: EASE }}
           />
         )}
-        <div className="agent-name syne">{agent.name}</div>
-        <ul className="agent-tasks">
-          {agent.tasks.map((task) => (
-            <li key={task}>{task}</li>
-          ))}
-        </ul>
-        {agent.saving && (
-          <div className="agent-saving"><strong>{agent.saving}</strong> <span className="s-d">saved per hire</span><span className="s-m">saved / hire</span></div>
-        )}
+        <img
+          className={agent.comingSoon ? "agent-img agent-egg" : "agent-img"}
+          src={`/images/agents/${agent.comingSoon ? "avatars" : "cutouts"}/${agent.name.toLowerCase()}${agent.comingSoon ? "-egg" : ""}.webp`}
+          alt=""
+          width={320}
+          height={320}
+          loading="lazy"
+        />
+        {agent.comingSoon && <span className="agent-status">Hatching soon</span>}
+        {agent.about && <p className="agent-about mt-2">{agent.about}</p>}
+        <div className="agent-foot">
+          <div className="agent-name syne">{agent.name}</div>
+          {agent.role && <div className="agent-role">{agent.role}</div>}
+        </div>
       </motion.div>
     </motion.div>
   );
@@ -116,7 +122,7 @@ export default function Platform() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 1.1, delay: 0.1, ease: EASE }}
         >
-          Pay <em>only for the agents</em> you deploy.
+          Agents that work as an <em>entire hiring team</em>
         </motion.h2>
         <motion.p
           className="platform-sub"
@@ -125,7 +131,7 @@ export default function Platform() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.8, delay: 0.28, ease: EASE }}
         >
-          Pick your agent and hire your team. No monthly commitment.
+          Create jobs, integrate with your existing ATS, generate ranked shortlist, <br /> schedule interviews, and manage candidate communications
         </motion.p>
         <div ref={rowRef} className="platform-grid">
           {AGENTS.map((agent, i) => (

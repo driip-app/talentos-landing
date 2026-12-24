@@ -3,11 +3,7 @@ import dynamic from "next/dynamic";
 
 const GradientWaves = dynamic(() => import("@/comps/Global/GradientWaves/GradientWaves"), { ssr: false });
 
-interface HeroProps {
-  onOpenWaitlist: () => void;
-}
-
-export default function Hero({ onOpenWaitlist }: HeroProps) {
+export default function Hero() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -24,7 +20,7 @@ export default function Hero({ onOpenWaitlist }: HeroProps) {
       </div>
       <div className="hero-inner">
         <h1 className="syne">
-          <span className="hero-title-word">Hiring agents for Canadian businesses</span>{" "}
+          <span className="hero-title-word">Hiring agents for growing businesses</span>{" "}
           <br />
           <em className="hero-title-word">Your first role is always on us</em>
         </h1>
@@ -41,8 +37,8 @@ export default function Hero({ onOpenWaitlist }: HeroProps) {
           }}
           onMouseLeave={e => { e.currentTarget.style.transform = "perspective(700px) rotateX(0deg) rotateY(0deg) scale(1)"; }}
         >
-          <span className="hero-banner-text syne">Show us your week before we fix it&nbsp;</span>
-          <button onClick={onOpenWaitlist} className="hero-cta" style={{ fontFamily: "'Inter', sans-serif", textTransform: "none" }}>Let&apos;s clock in</button>
+          <span className="hero-banner-text syne">No subscription. On-demand agents&nbsp;</span>
+          <a href="#demo" className="hero-cta" style={{ fontFamily: "'Inter', sans-serif", textTransform: "none" }}>Request Demo</a>
         </div>
       </div>
     </section>
