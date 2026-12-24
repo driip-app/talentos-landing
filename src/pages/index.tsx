@@ -1,17 +1,14 @@
 import Head from "next/head";
-import { useState } from "react";
 import Nav from "@/comps/landing/Nav";
 import Hero from "@/comps/landing/Hero";
+import VideoSection from "@/comps/landing/VideoSection";
 import Platform from "@/comps/landing/Platform";
 import Features from "@/comps/landing/Features";
 import Signup from "@/comps/landing/Signup";
 import AgentFinderSection from "@/comps/AgentFinderSection";
-import TalentOSWaitlist from "@/comps/TalentOSWaitlist";
 import SiteFooter from "@/comps/landing/SiteFooter";
 
 export default function TalentOSPage() {
-  const [showWaitlist, setShowWaitlist] = useState(false);
-
   return (
     <>
       <Head>
@@ -25,30 +22,13 @@ export default function TalentOSPage() {
         />
       </Head>
       <Nav />
-      <Hero onOpenWaitlist={() => setShowWaitlist(true)} />
+      <Hero />
+      <VideoSection />
       <Platform />
       <Features />
       <AgentFinderSection />
       <Signup />
       <SiteFooter />
-      {showWaitlist && (
-        <div style={{ position: "fixed", inset: 0, zIndex: 1000, overflowY: "auto" }}>
-          <button
-            onClick={() => setShowWaitlist(false)}
-            style={{
-              position: "fixed", top: 16, right: 20, zIndex: 1001,
-              background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.15)",
-              borderRadius: 6, color: "#fff", fontSize: 18, lineHeight: 1,
-              width: 36, height: 36, cursor: "pointer", display: "flex",
-              alignItems: "center", justifyContent: "center",
-            }}
-            aria-label="Close"
-          >
-            ×
-          </button>
-          <TalentOSWaitlist />
-        </div>
-      )}
     </>
   );
 }

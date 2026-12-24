@@ -21,12 +21,12 @@ export default function Features() {
     <section className="features" id="features">
       <div className="features-inner">
         <motion.h2
-          className="section-title syne"
+          className="section-title syne !text-[96px]"
           initial={{ clipPath: "inset(0 100% 0 0)", opacity: 0, y: 16 }}
           whileInView={{ clipPath: "inset(0 0% 0 0)", opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
+          viewport={{ once: true, margin: "-80px 0px" }}
           transition={{ duration: 1.1, delay: 0.1, ease: EASE }}
-        >The right candidates surface.<br />{" "}Everything else, handled.
+        >Better hiring starts when<br />{" "}<em style={{ fontStyle: "normal", color: "#fff" }}>you are in control</em>.
         </motion.h2>
         <motion.p
           className="section-sub"
@@ -35,7 +35,7 @@ export default function Features() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.8, delay: 0.32, ease: EASE }}
         >
-          Stop managing a process and start making actual hires.
+        
         </motion.p>
         <div className="features-carousel">
           <motion.div
@@ -55,13 +55,8 @@ export default function Features() {
               <div className="feature-panel" id="p-screening">
                 <div>
                   <div className="fp-agent-tag a1 mono">INTELLIGENT SCREENING</div>
-                  <h3 className="fp-title syne">Surface your top 20 candidates from<br />{" "}a pile of 200.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Required skills are considered technical must-haves, scored as present or absent in context</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Experience band is matched against your approved range, not an arbitrary number</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Scope signals — team size, industry, and problem type — surface candidates who&apos;ve operated at comparable scale</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Growth markers identify trajectory, not just tenure — year 3 of a steep curve outweighs year 8 of a flat one</span></div>
-                  </div>
+                  <h3 className="fp-title syne">Find qualified candidates faster.</h3>
+                  <p className="fp-desc">Evaluate applications against role-specific requirements.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -86,14 +81,9 @@ export default function Features() {
 
               <div className="feature-panel" id="p-bias">
                 <div>
-                  <div className="fp-agent-tag a1 mono">Evidence Based Scoring</div>
-                  <h3 className="fp-title syne">We strip the bias fields<br />{" "}before scoring runs.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Name, address, institution stripped at ingestion — not as an afterthought, but as architecture</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Candidates scored against your rubric independently, with no anchoring from other CVs</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Grounded in validity research and bias-interruption frameworks</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Your shortlist is backed by criterion-level evidence</span></div>
-                  </div>
+                  <div className="fp-agent-tag a1 mono">EVIDENCE-BASED SCORING</div>
+                  <h3 className="fp-title syne">Evaluate skills, not assumptions.</h3>
+                  <p className="fp-desc">Reduce the influence of irrelevant personal information.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -115,14 +105,9 @@ export default function Features() {
 
               <div className="feature-panel" id="p-jd">
                 <div>
-                  <div className="fp-agent-tag a1 mono">SMART JD BUILDER</div>
-                  <h3 className="fp-title syne">Have a job description ready<br />{" "}in less than a minute.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Guided discovery across 9 dimensions: seniority, outcomes, skills, culture signals, compensation, and 4 more</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Generic phrases blocked — &quot;fast-paced environment&quot; will be kindly declined</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Review inline, edit by section, or regenerate fully</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>One-click posting to LinkedIn, Indeed, and your careers page</span></div>
-                  </div>
+                  <div className="fp-agent-tag a1 mono">JOB DESCRIPTION BUILDER</div>
+                  <h3 className="fp-title syne">Better hires start with better job posts.</h3>
+                  <p className="fp-desc">Create clear job descriptions and screening criteria.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -152,14 +137,9 @@ export default function Features() {
 
               <div className="feature-panel" id="p-ats">
                 <div>
-                  <div className="fp-agent-tag a1 mono">ATS INTEGRATION</div>
-                  <h3 className="fp-title syne">Already on Lever, Ashby or HiBob?<br />{" "}Connect in under 2 minutes.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Lever, Ashby, HiBob supported</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>OAuth connection in under 2 minutes with no IT ticket required</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>New applications sync automatically and are scored as they arrive</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Manual upload supported: PDF, DOCX, or plain text</span></div>
-                  </div>
+                  <div className="fp-agent-tag a1 mono">ATS INTEGRATIONS</div>
+                  <h3 className="fp-title syne">Keep your existing hiring tools.</h3>
+                  <p className="fp-desc">Connect supported platforms or upload applications directly.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -180,13 +160,8 @@ export default function Features() {
               <div className="feature-panel" id="p-transparency">
                 <div>
                   <div className="fp-agent-tag a1 mono">SCORE TRANSPARENCY</div>
-                  <h3 className="fp-title syne">Every score explained.<br />{" "}Override anything.<br />{" "}Log everything.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Criterion-level evidence breakdown on every candidate card with a full evidence log</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Override any criterion in one click, add a reason, and the score recalculates</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Every override is logged with a timestamp, operator, and reason — full audit trail included</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Review the evidence behind each score — every decision is documented</span></div>
-                  </div>
+                  <h3 className="fp-title syne">Know how every candidate is scored.</h3>
+                  <p className="fp-desc">Review scoring evidence and make better hiring decisions.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -208,15 +183,9 @@ export default function Features() {
 
               <div className="feature-panel" id="p-scheduling">
                 <div>
-                  <div className="fp-agent-tag a2 mono">SMART SCHEDULING</div>
-                  <h3 className="fp-title syne">11 email threads<br />{" "}to find a 45-minute slot?<br />{" "}Never again.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Tell Driip who should join the interview panel, and it checks their calendars automatically</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Pulls availability from Google Calendar — no guesses, no invented slots</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Spots conflicts and puts the decision back on you — &quot;Marcus is blocked Thursday. Proceed without him, or wait?&quot; Your call</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Interview mode selection available for Zoom, Google Meet, Microsoft Teams, in-person, or phone. Meeting link auto-generated for Google Meet</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Full dispatch</span></div>
-                  </div>
+                  <div className="fp-agent-tag a2 mono">INTERVIEW SCHEDULING</div>
+                  <h3 className="fp-title syne">Reclaim time to grow your business.</h3>
+                  <p className="fp-desc">Coordinate candidates and interview panels.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -247,15 +216,9 @@ export default function Features() {
 
               <div className="feature-panel" id="p-comms">
                 <div>
-                  <div className="fp-agent-tag a3 mono">SEAMLESS COMMUNICATION</div>
-                  <h3 className="fp-title syne">Every candidate hears<br />{" "}from you, even when<br />{" "}you forget.</h3>
-                  <div className="fp-bullets">
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Application receipts, interview confirmations, rejections, offers, status updates — all handled</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Personalized to each candidate — not a 2015 mail merge, not a template that reads like one</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Stale candidate detector nudges you if there&apos;s no contact for 7 days — your employer brand depends on it</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Rejection SLA: prompts you when a hiring decision sits for 72+ hours with no rejection sent to the candidate</span></div>
-                    <div className="fp-bullet"><div className="fp-check t">✓</div><span>Bulk send with per-email copy, full audit log, and GDPR compliance built in</span></div>
-                  </div>
+                  <div className="fp-agent-tag a3 mono">CANDIDATE COMMUNICATIONS</div>
+                  <h3 className="fp-title syne">Keep candidates in the loop.</h3>
+                  <p className="fp-desc">Boost employer branding by never ghosting on candidate follow-up or updates.</p>
                 </div>
                 <div>
                   <div className="mc">
@@ -301,7 +264,7 @@ export default function Features() {
             </div>
           </motion.div>
           <div className="pcar-dots">
-            {["Smart Screening", "Bias-Free", "JD Builder", "ATS Connect", "Transparency", "Scheduling", "Comms Bot"].map((label, i) => (
+            {["Intelligent Screening", "Evidence-based Scoring", "Job Description Builder", "ATS Integrations", "Score Transparency", "Interview Scheduling", "Candidate Communications"].map((label, i) => (
               <button
                 key={i}
                 className={`pcar-dot${activeIdx === i ? " active" : ""}`}
