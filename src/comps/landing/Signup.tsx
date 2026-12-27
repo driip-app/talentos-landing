@@ -6,7 +6,7 @@ import { trackWaitlistJoined } from "@/lib/analytics";
 const Threads = dynamic(() => import("@/comps/Threads"), { ssr: false });
 
 const OPTIONS = [
-  "I have 200 CVs and no time to read them",
+  "I have 200 résumés and no time to read them",
   "Every interview takes 11 emails to schedule",
   "Candidates are going dark — nobody's following up",
   "I don't even have a job description yet",
@@ -109,7 +109,7 @@ export default function Signup() {
             <div style={{ textAlign: "center", padding: "44px 20px" }}>
               <div className="form-success-icon">🎉</div>
               <div className="form-success-title syne">You&apos;re on the priority list.</div>
-              <p className="form-success-sub" style={{ color: "rgba(255,255,255,0.45)" }}>We&apos;ll be in touch within one business day. In the meantime, that pile of CVs isn&apos;t getting any smaller — but it&apos;s about to.</p>
+              <p className="form-success-sub" style={{ color: "rgba(255,255,255,0.45)" }}>We&apos;ll be in touch within one business day. In the meantime, that pile of résumés isn&apos;t getting any smaller — but it&apos;s about to.</p>
             </div>
           )}
         </div>

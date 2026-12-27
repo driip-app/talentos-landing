@@ -71,7 +71,7 @@ export default function Features() {
                       <div className="crow"><div className="sr s">88</div><div style={{ flex: 1 }}><div className="cname">Marcus Webb</div><div className="crole">Lead Frontend · 6y exp</div></div><div className="ctag s">STRONG</div></div>
                       <div className="crow"><div className="sr m">71</div><div style={{ flex: 1 }}><div className="cname">Ayla Torres</div><div className="crole">Senior Dev · 4y exp</div></div><div className="ctag m">MAYBE</div></div>
                       <div style={{ marginTop: 10, padding: "9px 11px", background: "rgba(159,115,230,0.05)", borderRadius: 7, border: "1px solid rgba(159,115,230,0.15)" }}>
-                        <div style={{ fontSize: 11, fontFamily: "'Geom',sans-serif", fontWeight: 700, color: "var(--teal)", marginBottom: 2 }}>258 CVs scored</div>
+                        <div style={{ fontSize: 11, fontFamily: "'Geom',sans-serif", fontWeight: 700, color: "var(--teal)", marginBottom: 2 }}>258 résumés scored</div>
                         <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)" }}>Delivered by next morning</div>
                       </div>
                     </div>
