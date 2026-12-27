@@ -56,7 +56,7 @@ export default function Features() {
                 <div>
                   <div className="fp-agent-tag a1 mono">INTELLIGENT SCREENING</div>
                   <h3 className="fp-title syne">Find qualified candidates faster.</h3>
-                  <p className="fp-desc">Evaluate applications against role-specific requirements.</p>
+                  <p className="fp-desc">Score applications against role-specific requirements.</p>
                 </div>
                 <div>
                   <div className="mc">
