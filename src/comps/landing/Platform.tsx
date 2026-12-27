@@ -20,7 +20,7 @@ type Agent = {
 };
 
 const AGENTS: Agent[] = [
-  { name: "Scribe", role: "Job Architect", about: "Define role requirements, establish screening criteria, share rubric with hiring manager for feedback, and post job on socials.", fan: { x: "158%", y: 64, rotate: -11, z: 1 } },
+  { name: "Scribe", role: "Job Architect", about: "Define role requirements, establish screening criteria, share them with hiring manager for feedback, and post job on socials.", fan: { x: "158%", y: 64, rotate: -11, z: 1 } },
   { name: "Scout", role: "Screener", about: "Connect your existing ATS, evaluate applications against the approved criteria, and receive a competitive ranked shortlist.", fan: { x: "95%", y: 24, rotate: -7, z: 2 } },
   { name: "Sync", role: "Interview Scheduler", about: "Integrate your calendar, coordinate panel availability, find open interview slots, and manage candidate interview invitations.", fan: { x: "32%", y: 4, rotate: -2, z: 3 } },
   { name: "Pulse", role: "Communicator", about: "Generate candidate email templates, manage candidate updates, automate application follow-ups, and hiring communications.", fan: { x: "-32%", y: 4, rotate: 2, z: 3 } },
