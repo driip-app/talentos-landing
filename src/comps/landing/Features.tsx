@@ -185,20 +185,20 @@ export default function Features() {
                 <div>
                   <div className="fp-agent-tag a2 mono">INTERVIEW SCHEDULING</div>
                   <h3 className="fp-title syne">Reclaim time to grow your business.</h3>
-                  <p className="fp-desc">Coordinate candidates and interview panels.</p>
+                  <p className="fp-desc">Coordinate candidates and interviewers.</p>
                 </div>
                 <div>
                   <div className="mc">
                     <div className="mc-hdr"><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-ttl mono">Interview Scheduler · Alex Chen</div></div>
                     <div className="mc-body">
                       <div className="wf-steps">
-                        <div className="wf-step done">Panel ✓</div><div className="wf-arrow">›</div>
+                        <div className="wf-step done">Interviewers ✓</div><div className="wf-arrow">›</div>
                         <div className="wf-step done">Availability ✓</div><div className="wf-arrow">›</div>
                         <div className="wf-step active">Mode</div><div className="wf-arrow">›</div>
                         <div className="wf-step next">Slots</div><div className="wf-arrow">›</div>
                         <div className="wf-step next">Dispatch</div>
                       </div>
-                      <div style={{ fontSize: 9, fontFamily: "'Roboto Mono',monospace", color: "#CEB5F8", letterSpacing: ".06em", marginBottom: 7 }}>PANEL MEMBERS</div>
+                      <div style={{ fontSize: 9, fontFamily: "'Roboto Mono',monospace", color: "#CEB5F8", letterSpacing: ".06em", marginBottom: 7 }}>INTERVIEWERS</div>
                       <div className="panel-member"><div className="pm-dot ok"></div><div style={{ flex: 1 }}><div className="pm-name">Marcus H.</div><div className="pm-role">Hiring Manager</div></div><div className="pm-avail mono">Mon Wed Fri</div></div>
                       <div className="panel-member"><div className="pm-dot ok"></div><div style={{ flex: 1 }}><div className="pm-name">Alex C.</div><div className="pm-role">Technical Lead</div></div><div className="pm-avail mono">Tue Wed Thu</div></div>
                       <div className="panel-member"><div className="pm-dot warn"></div><div style={{ flex: 1 }}><div className="pm-name">Sam W.</div><div className="pm-role">CTO</div></div><div className="pm-conflict mono">! Blocked Thu</div></div>
