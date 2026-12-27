@@ -195,7 +195,7 @@ export default function Features() {
                         <div className="wf-step done">Interviewers ✓</div><div className="wf-arrow">›</div>
                         <div className="wf-step done">Availability ✓</div><div className="wf-arrow">›</div>
                         <div className="wf-step active">Mode</div><div className="wf-arrow">›</div>
-                        <div className="wf-step next">Slots</div><div className="wf-arrow">›</div>
+                        <div className="wf-step next">Times</div><div className="wf-arrow">›</div>
                         <div className="wf-step next">Dispatch</div>
                       </div>
                       <div style={{ fontSize: 9, fontFamily: "'Roboto Mono',monospace", color: "#CEB5F8", letterSpacing: ".06em", marginBottom: 7 }}>INTERVIEWERS</div>
