@@ -137,13 +137,13 @@ export default function Features() {
 
               <div className="feature-panel" id="p-ats">
                 <div>
-                  <div className="fp-agent-tag a1 mono">ATS INTEGRATIONS</div>
+                  <div className="fp-agent-tag a1 mono">HIRING TOOLS (ATS)</div>
                   <h3 className="fp-title syne">Keep your existing hiring tools.</h3>
                   <p className="fp-desc">Connect supported platforms or upload applications directly.</p>
                 </div>
                 <div>
                   <div className="mc">
-                    <div className="mc-hdr"><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-ttl">Connected ATS integrations</div></div>
+                    <div className="mc-hdr"><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-ttl">Connected hiring tools</div></div>
                     <div className="mc-body">
                       <div className="ats-grid">
                         <div className="ats-item"><div className="ats-ico logo">{/* eslint-disable-next-line @next/next/no-img-element */}<img src="/images/ats/lever.png" alt="Lever" /></div><div><div className="ats-nm syne">Lever</div><div className="ats-st" style={{ color: "var(--teal)" }}>● Connected</div></div></div>
@@ -264,7 +264,7 @@ export default function Features() {
             </div>
           </motion.div>
           <div className="pcar-dots">
-            {["Intelligent Screening", "Evidence-based Scoring", "Job Description Builder", "ATS Integrations", "Score Transparency", "Interview Scheduling", "Candidate Communications"].map((label, i) => (
+            {["Intelligent Screening", "Evidence-based Scoring", "Job Description Builder", "Hiring tools", "Score Transparency", "Interview Scheduling", "Candidate Communications"].map((label, i) => (
               <button
                 key={i}
                 className={`pcar-dot${activeIdx === i ? " active" : ""}`}
