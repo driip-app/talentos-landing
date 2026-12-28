@@ -167,15 +167,11 @@ export default function Features() {
                   <div className="mc">
                     <div className="mc-hdr"><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-ttl">Alex Chen · Score breakdown</div></div>
                     <div className="mc-body">
-                      <div className="srow"><div className="slbl"><span className="slbl-t">Required Skills</span><span className="slbl-v mono">4/5 met</span></div><div className="sbar"><div className="sbar-f" style={{ width: "80%" }}></div></div></div>
-                      <div className="srow"><div className="slbl"><span className="slbl-t">Experience Band</span><span className="slbl-v mono">Within range</span></div><div className="sbar"><div className="sbar-f" style={{ width: "100%" }}></div></div></div>
-                      <div className="srow"><div className="slbl"><span className="slbl-t">Scope Signals</span><span className="slbl-v mono">3/4 present</span></div><div className="sbar"><div className="sbar-f" style={{ width: "75%" }}></div></div></div>
-                      <div className="srow"><div className="slbl"><span className="slbl-t">Growth Markers</span><span className="slbl-v mono">Strong</span></div><div className="sbar"><div className="sbar-f" style={{ width: "92%" }}></div></div></div>
-                      <div className="stotal"><div><div className="stotal-lbl">Composite Score</div><div style={{ fontSize: 10, color: "rgba(255,255,255,0.4)", marginTop: 1 }}>Scored against your criteria</div></div><div className="stotal-val">94<span style={{ fontSize: 14, color: "rgba(255,255,255,0.4)" }}>/100</span></div></div>
-                      <div style={{ display: "flex", gap: 6, marginTop: 9 }}>
-                        <div style={{ padding: "5px 9px", borderRadius: 4, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "rgba(52,211,153,0.1)", color: "#34D399", border: "1px solid rgba(52,211,153,0.25)", cursor: "pointer" }}>OVERRIDE CRITERION</div>
-                        <div style={{ padding: "5px 9px", borderRadius: 4, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "#17171b", color: "rgba(255,255,255,0.4)", border: "1px solid rgba(255,255,255,0.07)", cursor: "pointer" }}>VIEW AUDIT LOG</div>
-                      </div>
+                      <div className="srow"><div className="slbl"><span className="slbl-t">Required skills</span><span className="slbl-v mono">4/5 met</span></div><div className="sbar"><div className="sbar-f" style={{ width: "80%" }}></div></div></div>
+                      <div className="srow"><div className="slbl"><span className="slbl-t">Experience</span><span className="slbl-v mono">Within range</span></div><div className="sbar"><div className="sbar-f" style={{ width: "100%" }}></div></div></div>
+                      <div className="srow"><div className="slbl"><span className="slbl-t">Scope of work</span><span className="slbl-v mono">3/4 met</span></div><div className="sbar"><div className="sbar-f" style={{ width: "75%" }}></div></div></div>
+                      <div className="srow"><div className="slbl"><span className="slbl-t">Growth</span><span className="slbl-v mono">Strong</span></div><div className="sbar"><div className="sbar-f" style={{ width: "92%" }}></div></div></div>
+                      <div className="stotal"><div><div className="stotal-lbl">Overall score</div><div style={{ fontSize: 10, color: "rgba(255,255,255,0.4)", marginTop: 1 }}>Scored against your criteria</div></div><div className="stotal-val">94<span style={{ fontSize: 14, color: "rgba(255,255,255,0.4)" }}>/100</span></div></div>
                     </div>
                   </div>
                 </div>
