@@ -62,14 +62,14 @@ export default function Features() {
                   <div className="mc">
                     <div className="mc-hdr"><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-dot"></div><div className="mc-ttl">Senior React Engineer · 258 applicants</div></div>
                     <div className="mc-body">
-                      <div style={{ display: "flex", gap: 5, marginBottom: 11 }}>
-                        <div style={{ padding: "3px 8px", borderRadius: 3, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "rgba(52,211,153,0.12)", color: "#34D399", border: "1px solid rgba(52,211,153,0.3)" }}>STRONG 3</div>
-                        <div style={{ padding: "3px 8px", borderRadius: 3, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "#17171b", color: "rgba(255,255,255,0.4)", border: "1px solid rgba(255,255,255,0.07)" }}>MAYBE 2</div>
-                        <div style={{ padding: "3px 8px", borderRadius: 3, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "#17171b", color: "rgba(255,255,255,0.4)", border: "1px solid rgba(255,255,255,0.07)" }}>PASS 2</div>
+                      <div style={{ display: "flex", flexWrap: "wrap", gap: 5, marginBottom: 11 }}>
+                        <div style={{ padding: "3px 8px", borderRadius: 3, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "rgba(52,211,153,0.12)", color: "#34D399", border: "1px solid rgba(52,211,153,0.3)" }}>STRONG MATCH 3</div>
+                        <div style={{ padding: "3px 8px", borderRadius: 3, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "#17171b", color: "rgba(255,255,255,0.4)", border: "1px solid rgba(255,255,255,0.07)" }}>PARTIAL MATCH 2</div>
+                        <div style={{ padding: "3px 8px", borderRadius: 3, fontSize: 9, fontFamily: "'Roboto Mono',monospace", background: "#17171b", color: "rgba(255,255,255,0.4)", border: "1px solid rgba(255,255,255,0.07)" }}>NOT A MATCH 2</div>
                       </div>
-                      <div className="crow"><div className="sr s">94</div><div style={{ flex: 1 }}><div className="cname">Alex Chen</div><div className="crole">Staff Engineer · 8y exp</div></div><div className="ctag s">STRONG</div></div>
-                      <div className="crow"><div className="sr s">88</div><div style={{ flex: 1 }}><div className="cname">Marcus Webb</div><div className="crole">Lead Frontend · 6y exp</div></div><div className="ctag s">STRONG</div></div>
-                      <div className="crow"><div className="sr m">71</div><div style={{ flex: 1 }}><div className="cname">Ayla Torres</div><div className="crole">Senior Dev · 4y exp</div></div><div className="ctag m">MAYBE</div></div>
+                      <div className="crow"><div className="sr s">94</div><div style={{ flex: 1 }}><div className="cname">Alex Chen</div><div className="crole">Staff Engineer · 8y exp</div></div><div className="ctag s">STRONG MATCH</div></div>
+                      <div className="crow"><div className="sr s">88</div><div style={{ flex: 1 }}><div className="cname">Marcus Webb</div><div className="crole">Lead Frontend · 6y exp</div></div><div className="ctag s">STRONG MATCH</div></div>
+                      <div className="crow"><div className="sr m">71</div><div style={{ flex: 1 }}><div className="cname">Ayla Torres</div><div className="crole">Senior Dev · 4y exp</div></div><div className="ctag m">PARTIAL MATCH</div></div>
                       <div style={{ marginTop: 10, padding: "9px 11px", background: "rgba(159,115,230,0.05)", borderRadius: 7, border: "1px solid rgba(159,115,230,0.15)" }}>
                         <div style={{ fontSize: 11, fontFamily: "'Geom',sans-serif", fontWeight: 700, color: "var(--teal)", marginBottom: 2 }}>258 résumés scored</div>
                         <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)" }}>Delivered by next morning</div>

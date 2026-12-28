@@ -25,7 +25,7 @@ export default function Hero() {
           <em className="hero-title-word">Your first role is always on us</em>
         </h1>
         <p className="hero-sub" style={{ fontFamily: "'Inter', sans-serif" }}>
-          Agents designed to complement, not replace, human decision-making
+          Driip does the busywork. You decide who to hire.
         </p>
         <div
           className={`hero-banner${isMobile ? " hero-banner-mobile" : ""}`}
