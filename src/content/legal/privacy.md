@@ -120,7 +120,7 @@ Depending on the features an employer turns on, Driip's AI tools can:
 **Automated decisions.** If an employer enables them, some steps happen automatically based on the AI score, without a person reviewing each application first:
 
 - **Automatic rejection.** An application that scores clearly below the employer's criteria may be rejected automatically, and you may be sent a notice saying so. If our system could not read your résumé reliably, the application is not rejected automatically; it goes to a person to review.
-- **Shortlist and waitlist.** When there are more qualified applicants than interview places, the highest-scoring applications are shortlisted and the others are placed on a waitlist. Waitlisted applicants are moved up automatically when a place becomes free.
+- **Shortlist and waitlist.** When there are more qualified applicants than interview places, the highest-scoring applications are shortlisted and the others are placed on a waitlist. Waitlisted applicants are moved up automatically when a place becomes free. If a higher-ranked application arrives later, a shortlisted applicant who has not yet been contacted about moving forward may be moved to the waitlist.
 
 If a decision about you was made automatically, you can ask the employer, or ask us and we will pass your request on, for:
 
