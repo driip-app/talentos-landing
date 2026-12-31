@@ -1,7 +1,7 @@
 # Driip Privacy Policy
 
 **Effective:** December 16, 2026
-**Last updated:** December 19, 2026
+**Last updated:** December 31, 2026
 
 Driip Inc. ("**Driip**", "**we**", "**us**") provides an AI-assisted hiring platform used by employers. This policy explains how we handle personal information on driip.ai, app.driip.ai, our candidate application pages, our interview-scheduling pages, and the emails we send. It covers three groups of people: **job applicants**, **employer users** (recruiters, hiring managers and interviewers), and **visitors** to our websites.
 
@@ -67,6 +67,7 @@ If an employer adds you to an interview panel, we receive your name and email ad
 - From you directly.
 - From the employer, including résumés it uploads or forwards to Driip.
 - From systems the employer connects to Driip, such as its applicant tracking system (for example Lever) or HR platform (for example scheduled applicant reports from Rippling).
+- From a Google Form the employer connects to Driip: your answers and the résumé file you attached.
 - From your use of the service.
 
 We do not collect applicant information from job boards or public social-media profiles.
@@ -141,7 +142,7 @@ AI outputs can be incomplete or wrong. A low score does not mean you are unquali
 | Provider | Purpose | Information involved |
 |---|---|---|
 | Hetzner Online GmbH | Hosting of our servers and database | All service data |
-| Cloudflare (R2) | Storage of company documents that employers upload | Uploaded company documents |
+| Cloudflare (R2) | Storage of résumé files and of company documents that employers upload | Résumé files, uploaded company documents |
 | OpenRouter, and the model providers it routes to (currently Anthropic, OpenAI and ElevenLabs) | AI processing: screening, drafting, assistant chat, speech-to-text and text-to-speech | Application materials, employer content, chat and voice input |
 | Resend | Sending email | Recipient name and email address, email content |
 | Google | Sign-in, Calendar and Meet scheduling | Account identifiers, free/busy information, interview event details |
@@ -156,7 +157,7 @@ We do not sell personal information.
 
 ## 6. Where information is processed
 
-Our main servers are located in Nuremberg, Germany. Several of our service providers, including our AI, email and analytics providers, process information in the United States and possibly other countries. Information processed outside your province or country is subject to the laws there and may be accessible to courts, law enforcement and national security authorities in those places. To learn more about how our service providers outside Canada handle personal information, contact our privacy contact.
+Our main servers are located in Nuremberg, Germany. Several of our service providers, including our AI, email and analytics providers, process information in the United States and possibly other countries. Résumé files and company documents are stored with Cloudflare, which may keep them in a different country from our main servers. Information processed outside your province or country is subject to the laws there and may be accessible to courts, law enforcement and national security authorities in those places. To learn more about how our service providers outside Canada handle personal information, contact our privacy contact.
 
 ## 7. How long we keep information
 
